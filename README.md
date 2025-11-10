@@ -1,2 +1,2 @@
-# Versionamento
-Projeto da UC de Versionamento SENAI
+# App de Receitas
+Este é um projeto simples de um aplicativo de receitas.
